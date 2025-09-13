@@ -1,0 +1,45 @@
+# Android/IntelliJ
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Log/keystores (keep keystore out of VCS)
+*.log
+*.keystore
+*.jks
+
+# Android specific
+app/build/
+**/build/
+
+# Kotlin/Java
+out/
+
+# Generated
+**/generated/
+
+# VSCode/Cursor
+.vscode/
+.cursor/
+
+# Misc
+*.apk
+*.aab
+
+# Secrets
+*.env
+.env*
+local.properties
+
